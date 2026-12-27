@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Картка приладу Daily Medical</title>
+<script>
+// Коротка адреса для QR: https://dmedqr.github.io/?123 -> картка EQ-0123
+var APP='https://script.google.com/macros/s/AKfycbwf-25IvIDKa01I7FEnjfKWJ4XKafOOcM-bOk2EHYgVI3iVpWII8mWi4vp8cn-3LrUPbg/exec';
+var m=(location.search+location.hash).match(/(\d{1,4})/);
+var url=m?APP+'?eq=EQ-'+('0000'+m[1]).slice(-4):APP;
+location.replace(url);
+</script>
+</head><body style="font-family:sans-serif;padding:16px">
+<p>Відкриваю картку приладу… Якщо нічого не відбувається, <a id="l" href="#">натисніть тут</a>.</p>
+<script>document.getElementById('l').href=url;</script>
+</body></html>
